@@ -1,0 +1,21 @@
+customer_name,customer_email,feedback_text,category,created_at
+John Doe,john@example.com,"The product is amazing! Works perfectly and customer service was great.",product,2024-01-15 10:30:00
+Jane Smith,jane@example.com,"App keeps crashing every time I try to checkout. This is urgent! Need fix ASAP.",bug,2024-01-16 14:20:00
+Bob Wilson,bob@example.com,"Billing issue - was charged twice for same order. Please refund immediately.",billing,2024-01-17 09:45:00
+Alice Brown,alice@example.com,"Good product but shipping was slow. Took 2 weeks to arrive.",service,2024-01-18 11:00:00
+Charlie Davis,charlie@example.com,"Love the new features! The dashboard is much better now.",product,2024-01-19 16:30:00
+Diana Miller,diana@example.com,"Customer support ignored my emails for 3 days. Very frustrated!!!",support,2024-01-20 08:15:00
+Eve Thompson,eve@example.com,"The mobile app UI is confusing. Hard to find basic features.",product,2024-01-21 13:45:00
+Frank Castle,frank@example.com,"Everything works fine. No complaints.",product,2024-01-22 10:00:00
+Grace Lee,grace@example.com,"Data export feature would be very helpful for our team. Please consider adding.",feature_request,2024-01-23 15:30:00
+Henry Adams,henry@example.com,"Security concern - password reset link expired too quickly.",support,2024-01-24 12:00:00
+Ivy Chen,ivy@example.com,"Great value for money! Will recommend to friends.",product,2024-01-25 09:30:00
+Jack Wilson,jack@example.com,"The search functionality is too slow. Takes 10 seconds to load.",bug,2024-01-26 14:00:00
+Karen Lee,karen@example.com,"Billing page is confusing. Need clearer pricing information.",billing,2024-01-27 11:15:00
+Leo Martinez,leo@example.com,"Love the mobile app! The new update fixed all previous issues.",product,2024-01-28 16:45:00
+Mona Singh,mona@example.com,"URGENT: Cannot access my account since yesterday. Need immediate help!",support,2024-01-29 08:00:00
+Nick Brown,nick@example.com,"Feature request: Add dark mode to the application.",feature_request,2024-01-30 13:20:00
+Olivia White,olivia@example.com,"The tutorial videos are very helpful. Great onboarding experience!",product,2024-01-31 10:45:00
+Paul Davis,paul@example.com,"Payment gateway keeps failing. Lost 3 orders because of this.",bug,2024-02-01 09:00:00
+Quinn Taylor,quinn@example.com,"Customer service resolved my issue quickly. Very satisfied.",support,2024-02-02 15:00:00
+Rachel Green,rachel@example.com,"Need API documentation for integration purposes.",feature_request,2024-02-03 11:30:00

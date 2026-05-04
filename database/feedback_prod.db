@@ -1,0 +1,17 @@
+-- This is a binary SQLite database file
+-- It will be created automatically when you run:
+-- 
+-- cd backend
+-- python -c "from app.database import init_db; init_db()"
+-- 
+-- Or when you first run the backend application:
+-- python run.py
+--
+-- The database will contain all tables defined in migrations
+-- and seed data from sample_data.sql
+--
+-- To manually create and seed the database:
+-- sqlite3 feedback_prod.db < migrations/001_create_feedback_table.sql
+-- sqlite3 feedback_prod.db < migrations/002_create_reports_table.sql
+-- sqlite3 feedback_prod.db < migrations/003_add_indexes.sql
+-- sqlite3 feedback_prod.db < seeds/sample_data.sql
